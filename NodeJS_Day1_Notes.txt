@@ -1,0 +1,215 @@
+NODE.JS LEARNING DAY 1 – INTRODUCTION TO NODE.JS
+
+Learning goal By the end of Day 1, you should understand what Node.js
+is, how to run JavaScript outside a browser, and how to inspect the
+Node.js environment.
+
+1.  WHAT IS NODE.JS?
+
+JavaScript is a programming language commonly used to make web pages
+interactive.
+
+In a browser, JavaScript runs inside the browser’s JavaScript engine.
+Node.js allows JavaScript to run outside the browser, directly on a
+computer or server.
+
+Node.js is: - Not a programming language. - Not a framework. - A
+JavaScript runtime environment.
+
+Node.js uses Google’s V8 JavaScript engine.
+
+A simple way to remember: - JavaScript is the language. - V8 is the
+engine that executes JavaScript. - Node.js is the runtime environment
+that provides JavaScript with tools to work outside the browser.
+
+Why use Node.js? - Build backend applications and web servers. - Create
+APIs. - Read and write files. - Work with databases through suitable
+libraries. - Use JavaScript for both frontend and backend development.
+
+2.  BROWSER JAVASCRIPT VS NODE.JS
+
+Browser JavaScript: - Runs inside a web browser. - Can interact with web
+pages using the DOM. - Provides browser objects such as window and
+document. - Commonly used to make websites interactive.
+
+Node.js: - Runs outside the browser. - Does not provide the browser
+DOM. - Provides APIs for tasks such as file handling and creating
+servers. - Commonly used for backend applications and command-line
+tools.
+
+Important: The browser and Node.js both execute JavaScript, but they
+provide different environments and APIs.
+
+3.  CHECK THE INSTALLATION
+
+Install the LTS version of Node.js from: https://nodejs.org/
+
+Open a terminal and run:
+
+    node -v
+    npm -v
+
+The commands display the installed Node.js and npm versions.
+
+What are they? - node: Runs JavaScript files using Node.js. - npm: Node
+Package Manager. It installs and manages packages used by JavaScript
+projects.
+
+If the terminal says that ‘node’ is not recognized: - Check that Node.js
+is installed. - Close and reopen the terminal. - If necessary, check the
+installation and PATH configuration.
+
+4.  YOUR FIRST NODE.JS PROGRAM
+
+Create a folder named node-learning.
+
+Open that folder in VS Code and create a file named index.js.
+
+Add this code:
+
+    console.log("Hello from Node.js!");
+
+    let a = 10;
+    let b = 20;
+
+    console.log("Sum:", a + b);
+
+Run the file from the terminal:
+
+    node index.js
+
+Expected output:
+
+    Hello from Node.js!
+    Sum: 30
+
+Explanation: - console.log() prints information in the terminal. - let
+creates variables. - The + operator adds the two numbers. - node
+index.js tells Node.js to execute index.js.
+
+5.  NODE.JS GLOBAL OBJECTS
+
+Create a file named global.js.
+
+Add:
+
+    console.log("Node version:", process.version);
+    console.log("Platform:", process.platform);
+    console.log("Current working directory:", process.cwd());
+
+    console.log("Window:", typeof window);
+    console.log("Document:", typeof document);
+    console.log("Global:", typeof global);
+
+Run:
+
+    node global.js
+
+Important terms:
+
+process.version Displays the Node.js version.
+
+process.platform Displays the operating-system platform identifier.
+
+process.cwd() Returns the current working directory: the directory from
+which the Node.js process was started.
+
+global Node.js global object.
+
+window and document These are browser objects. They are not available as
+browser DOM objects in a normal Node.js program.
+
+CommonJS note: In CommonJS modules, Node.js also provides __filename and
+__dirname. We will explore these when learning modules.
+
+6.  PROJECT SETUP AND package.json
+
+For a Node.js project, npm can create a package.json file.
+
+From inside the project folder, run:
+
+    npm init -y
+
+This creates package.json.
+
+package.json is the project’s configuration and package manifest. It can
+contain: - Project name. - Project version. - Description. - Entry-point
+metadata. - Scripts. - Dependencies. - Development dependencies.
+
+The -y option accepts the default answers automatically.
+
+Do not worry about memorizing every property today. We will use
+package.json more as the project grows.
+
+7.  DAY 1 PRACTICAL EXERCISES
+
+Exercise 1 – Basic calculator Create a JavaScript file that: - Declares
+two number variables. - Prints their addition. - Prints their
+subtraction. - Prints their multiplication. - Prints their division.
+
+Exercise 2 – Personal information Print your: - Name. - Age. -
+Designation or role. - Favourite programming language.
+
+Exercise 3 – System information Print: - Node.js version. -
+Operating-system platform. - Current working directory.
+
+Exercise 4 – Check available objects Use typeof to check: - window -
+document - process - global
+
+Write down the output and explain why window and document are not
+available as browser objects in Node.js.
+
+8.  KNOWLEDGE CHECK
+
+9.  What is Node.js?
+
+10. Is Node.js a programming language, a framework, or a runtime
+    environment?
+
+11. Which JavaScript engine does Node.js use?
+
+12. Which command displays the Node.js version?
+
+13. What is npm used for?
+
+14. Which command executes index.js?
+
+15. Does Node.js provide the browser DOM?
+
+16. What does process.cwd() return?
+
+17. What does console.log() do?
+
+18. Which command creates package.json with default answers?
+
+19. DAY 1 QUICK RECAP
+
+-   Node.js is a runtime environment for executing JavaScript outside
+    the browser.
+-   Node.js uses the V8 JavaScript engine.
+-   The node command executes JavaScript files.
+-   npm manages project packages.
+-   Node.js does not provide the browser DOM.
+-   process provides information about the running Node.js process.
+-   npm init -y creates a package.json file.
+
+DAY 1 COMPLETION CHECKLIST
+
+[ ] Node.js and npm are installed. [ ] I can check their versions. [ ] I
+created and ran index.js. [ ] I understand the difference between
+browser JavaScript and Node.js. [ ] I experimented with process and
+global. [ ] I initialized a project using npm init -y. [ ] I completed
+the practical exercises.
+
+NEXT LESSON – DAY 2
+
+NODE.JS MODULES
+
+Topics: - What is a module? - Why split code into multiple files? -
+CommonJS modules. - module.exports. - require(). - Built-in modules,
+custom modules, and npm packages. - Build a small calculator using
+separate files.
+
+Learning approach: Understand the concept, type the examples yourself,
+run the code, experiment with it, and complete the practical exercises
+before moving forward.
